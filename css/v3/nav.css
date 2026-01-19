@@ -1,0 +1,212 @@
+.main-navigation {
+  transition: all 0.4s ease 0s;
+  font-size: 20px;
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 0;
+  overflow-x: hidden;
+  z-index: 100;
+}
+.main-navigation.active {
+  top: 0;
+}
+.main-navigation .row {
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 991.98px) {
+  .main-navigation .logoHref .logo-img {
+    margin: 0;
+    max-width: 75px;
+  }
+}
+@media (max-width: 419.98px) {
+  .main-navigation .logoHref .logo-img {
+    margin: 0 auto;
+    display: flex;
+  }
+}
+.main-navigation .button__nav {
+  padding: 0 !important;
+  width: 235px !important;
+  height: 42px !important;
+  font-size: 18px !important;
+}
+@media (max-width: 419.98px) {
+  .main-navigation__right {
+    display: flex;
+    justify-content: space-around;
+  }
+}
+.main-navigation__mobile-menu-btn {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 5px 15px;
+  color: #fff;
+  border: 0;
+  overflow: hidden;
+  z-index: 101;
+}
+@media (max-width: 991.98px) {
+  .main-navigation__mobile-menu-btn {
+    display: block;
+  }
+}
+.main-navigation__list {
+  flex-wrap: nowrap;
+  display: flex;
+  justify-content: space-around;
+}
+@media (max-width: 991.98px) {
+  .main-navigation__list {
+    display: block;
+  }
+}
+@media (max-width: 419.98px) {
+  .main-navigation__list:hover {
+    width: unset;
+  }
+}
+@media (max-width: 419.98px) {
+  .main-navigation__list li {
+    display: flex;
+    justify-content: space-around;
+  }
+}
+.main-navigation__list-nav-li {
+  padding: 0px 20px;
+}
+.main-navigation__list-nav-li.active {
+  border-bottom: 5px solid #fff;
+}
+.main-navigation__list-nav-link {
+  padding: 25px 3px;
+  text-decoration: none;
+  display: block;
+}
+@media (max-width: 991.98px) {
+  .main-navigation__list-nav-link {
+    padding: 20px 0px;
+  }
+}
+.main-navigation__list-nav-link:hover {
+  text-decoration: none;
+}
+.main-navigation__phone-block {
+  padding: 25px 3px;
+  display: block;
+  border-bottom: 2px solid #fff;
+  display: flex;
+  justify-content: start;
+}
+@media (max-width: 991.98px) {
+  .main-navigation__phone-block {
+    padding: 20px 20px;
+  }
+}
+.main-navigation__phone-block a {
+  color: #000;
+  text-decoration: none;
+  line-height: 29px;
+}
+
+.main-navigation__icon-wa:hover {
+  box-shadow: 0px 0px 10px #fff;
+}
+.main-navigation__icon-tg {
+  width: 30px;
+  height: 30px;
+  background-color: #37aee2;
+  background-image: url(../../images/icon-telegram.png);
+  border-radius: 100%;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-size: 90%;
+  background-position: 1px 1px;
+  margin-right: 17px;
+}
+@media (max-width: 1199.98px) {
+  .main-navigation__icon-tg {
+    margin-right: 10px;
+  }
+}
+@media (max-width: 991.98px) {
+  .main-navigation__icon-tg {
+    margin-right: 17px;
+  }
+}
+.main-navigation__icon-tg:hover {
+  box-shadow: 0px 0px 10px #fff;
+}
+.main-navigation__drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 99;
+}
+@media (max-width: 991.98px) {
+  .main-navigation__container {
+    transition: all 0.4s ease 0s;
+    background-color: #fff;
+    padding: 70px 20px 10px;
+    position: fixed;
+    top: 0;
+    right: -600px;
+    bottom: 0;
+    left: unset;
+    width: 310px;
+    height: 100%;
+    z-index: 100;
+  }
+}
+@media (max-width: 419.98px) {
+  .main-navigation__container {
+    width: 100%;
+  }
+}
+@media (max-width: 991.98px) {
+  .main-navigation__container.show {
+    right: 0;
+  }
+}
+
+.head_nav_mt {
+  margin-top: 70px;
+}
+@media (max-width: 991.98px) {
+  .head_nav_mt {
+    margin-top: 0;
+  }
+}
+
+.button__nav-top-marafon {
+  position: fixed;
+  top: 3px;
+  left: 50%;
+  right: 0;
+  bottom: unset;
+  z-index: 100;
+  padding: 0;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  max-width: 220px;
+  transform: translateX(-50%);
+  background-repeat: no-repeat;
+  background-size: unset;
+  background-position: center;
+  width: 200px;
+  height: 39px;
+  text-align: center;
+  letter-spacing: -0.5px;
+  font-size: 18px;
+  margin: 0;
+}/*# sourceMappingURL=nav.css.map */
